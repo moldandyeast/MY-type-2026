@@ -1,0 +1,12 @@
+# Cloudflare Pages — long-cache the font binaries.
+# Filenames are stable, so a one-year immutable cache is safe and
+# saves bandwidth on repeat visits.
+
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.ttf
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.otf
+  Cache-Control: public, max-age=31536000, immutable
